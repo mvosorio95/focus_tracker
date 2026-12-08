@@ -1,0 +1,6 @@
+{
+  "name": "Vector — Productividad Prescriptiva",
+  "description": "PWA de productividad prescriptiva y alineación vital para priorizar ventas, aprendizaje aplicado y control de fugas de tiempo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
